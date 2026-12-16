@@ -37,7 +37,7 @@
     "@types/node": "^26.6.3",
     "@types/stremio-addon-sdk": "^1.6.12",
     "ts-standard": "^12.0.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   }
 }
